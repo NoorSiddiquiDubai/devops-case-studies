@@ -26,10 +26,10 @@ jobs:
 
       - name: Verify all case studies present
         run: |
-          for i in 01 02 03 04 05; do
+          for i in 01 02 03 04 05 06; do
             ls case-studies/${i}-*.md || { echo "Missing case study ${i}"; exit 1; }
           done
-          echo "All 5 case studies present."
+          echo "All 6 case studies present."
 
       - name: Verify no real IPs or secrets in case studies
         run: |
